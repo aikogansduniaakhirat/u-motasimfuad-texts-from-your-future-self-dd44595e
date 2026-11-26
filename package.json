@@ -1,0 +1,11 @@
+{
+  "name": "u-motasimfuad-texts-from-your-future-self-dd44595e",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A program that writes one line to /output/entry.txt: a text from your future self about the noise that was never the fridge.",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
